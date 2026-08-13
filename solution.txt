@@ -1,0 +1,8 @@
+* Overview of Git
+    * What is Git? 
+    * Why Git?
+          * What is Version control System VCS?
+          * Why VCS?
+          * Traditional system: Linux/windows?
+* Types of Version control System
+    * Cent
